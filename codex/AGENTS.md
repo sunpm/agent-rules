@@ -108,11 +108,12 @@ An artifact is anything you produce for people other than the person you're work
 - 共享的全局规则维护在 `~/.codex/AGENTS.md`。`CLAUDE.md` 和 Antigravity 的 `GEMINI.md` 作为兼容入口引用共享规则。
 - 项目事实、生产状态、历史决策和对外契约以项目级 `AGENTS.md` 及其指定的脚本、探针、决策记录和合同文件为准。
 
-## Git 提交规范
+## Git 提交与 PR 规范
 
 - 分支名按实际任务或改动命名，不添加 `ai`、AI 模型或 AI 编辑器相关标识（如 `gpt`、`claude`、`codex`、`cursor`、`copilot`），包括前缀、后缀和其他命名片段。
-- Commit 使用中文，必须包含 title 和 body，中间空一行。
-- Title 格式：`type(scope): 改动摘要`；scope 可省略。
+- Commit 和 PR 的标题格式为 `type(scope): 改动摘要` 或 `type: 改动摘要`，摘要和正文均使用中文。
+- `scope` 可省略。填写时使用本次改动涉及的具体模块的英文名，禁止使用项目名称。
+- Commit 必须包含标题和正文，中间空一行。
 - Type 按实际改动选择 feat、fix、refactor、docs、test、chore 等。
 - Title 简洁说明主要结果；body 默认 2–4 条，说明关键改动、行为变化及必要原因。
 - 根据最终 diff 编写，不记录对话过程、操作流水账，不逐个罗列文件。
