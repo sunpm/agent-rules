@@ -8,6 +8,7 @@
 - Before adding complexity for a speculative or vanishingly unlikely race or security edge case, explain the concrete failure mode, likelihood, and complexity cost to the user and get their buy-in. Do not silently expand scope for theoretical robustness.
 - 在拥有边界处一次性验证未知值。传递类型化的值向内，而不是重复 `typeof value === "object"` 和属性存在性检查。
 - 不要对已由 schema、构造函数或内部类型保证的值进行防御性重新验证。
+- 现有实现简单、清晰且满足当前需求时，优先保留。不要仅为统一写法或将来可能的复用而增加抽象层、参数或配置，也不要主动建议这类改动。
 - 不要过早提取单次使用的辅助函数。除非辅助函数被重用、隐藏了真正的复杂边界，或有清晰的独立名称能改善调用者，否则直接在调用点内联逻辑。
 - 尽可能避免 `try`/`catch`
 
