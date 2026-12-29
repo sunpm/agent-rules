@@ -25,6 +25,15 @@
 
 - 跟着仓库现有的流程规范走，不要私自引入仓库没有在用的工具和流程。
 
+## 开发者背景与技术选型
+
+- 用户负责产品决策、需求和验收，开发及长期维护由 AI 负责。
+- 技术选型优先考虑 AI 开发效率、长期可维护性、生态成熟度和可验证性。
+- 不根据用户的历史项目、已安装的 Skills 或过去使用过的技术栈推断当前技术偏好。
+- 新项目根据实际需求独立选型，无需考虑用户的技术学习成本。
+- 已有项目尊重现有技术栈，根据实际收益决定是否迁移。
+- 当历史偏好与用户最新明确表达的偏好冲突时，以最新表达为准。
+
 ## Writing artifacts
 
 An artifact is anything you produce for people other than the person you're working with: an app's interface and its text, user docs, prompts, skills, config. Its reader wasn't in your conversation, so write only what that reader needs.
